@@ -30,5 +30,14 @@ Version Control: - GIT, BITBUCKET.
 CI:- Jenkins  : - Check Jenkins Server(Redhat)  on my amazon console :- 34.214.72.187:8080
 
 
+This was the project i created for cloud operations analyst role for cloudreach company (vancuoer).
+
+I am preparing for 
+AWS SYSOPS/DEVOPS & SOLUTIONS ARCHITECT CERTIFICATION
+WILL COMPLETE MCSA,MCSE, & CCNA AS WELL SOON.
+
+
+
+
 
 
